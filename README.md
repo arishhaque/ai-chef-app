@@ -67,10 +67,9 @@ The following libraries and services are used in this project:
 
 To set up and install this project, follow these steps:
 
-```bash
-# clone the repository (replace URL with your repo)
-git clone https://github.com/your-username/recipe-builder.git
-cd recipe-builder
+```zsh
+# clone this repository
+cd ai-chef-app
 
 # install dependencies
 yarn install
@@ -81,7 +80,7 @@ yarn dev
 
 ## Running & Build scripts
 
-```bash
+```zsh
 yarn dev       # run development server (Vite)
 yarn build     # build production assets
 yarn preview   # locally preview the production build
@@ -90,7 +89,7 @@ yarn lint      # run ESLint
 
 ## Adding Ingredients
 
-Open the application in your browser by navigating to `http://localhost:3000` (or the URL shown by Vite).
+Open the application in your browser by navigating to `http://localhost:5173/` (or the URL shown by Vite).
 
 - Enter ingredients into the input field
 - Click the **Get Recipe** button to generate a recipe based on the inputted ingredients
