@@ -14,11 +14,9 @@ export function Recipe({ ingredients, handleClick }: RecipeProps) {
   /* when an ingredient is added it call the API to fetch recipe */
   useEffect(() => {
     if (ingredients.length > 4) {
-      getRecipeFromOllama(ingredients).then((response) => {
-        setRecipeList(response);
+      getRecipeFromOllama(ingredients).then((recipe) => {
+        setRecipeList(recipe);
         handleClick();
-      }).catch((error) => {
-        console.error("Error fetching recipe:", error);
       });
     }
   }, [ingredients]);
