@@ -125,12 +125,3 @@ In Vite, variables prefixed with `VITE_` are exposed to the client. For secrets 
 - If you plan to deploy, implement a server-side proxy to keep keys secret and enforce usage limits.
 
 ---
-
-If you'd like, I can also:
-
-- Convert `src/api/llm.ts` to read from `import.meta.env.VITE_*` variables.
-- Add a `.env.example` and update `.gitignore` automatically.
-
-Ingredients
-Instructions
-Cooking time
